@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Ali Benrami</h1>
 
 <p align="center">
-  Full-stack developer from Dallas building thoughtful web and mobile experiences.
+  A CS undergraduate from Dallas, building and learning.
 </p>
 
 <p align="center">
@@ -16,10 +16,9 @@
 
 ### About
 
-- Currently building [vault](https://github.com/AliBenrami/vault)
-- Learning TensorFlow
-- Ask me about Next.js, Flutter, Python, and product-minded engineering
-- Fun fact: I love shawarma
+- Currently building [TaskMaster](https://github.com/hamizfaraz/TaskMaster)
+- Ask me about Next.js, Python, and product-minded engineering
+- Fun fact: I love codex ;)
 
 ### Tech I Use
 
